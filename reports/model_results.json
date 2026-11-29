@@ -1,0 +1,32 @@
+{
+    "records": 1000,
+    "split": {
+        "training": 600,
+        "validation": 150,
+        "calibration": 100,
+        "testing": 150
+    },
+    "validation_results": {
+        "Linear Regression": {
+            "MAE": 5.343,
+            "RMSE": 6.773,
+            "R2": 0.9267
+        },
+        "Random Forest": {
+            "MAE": 5.064,
+            "RMSE": 6.92,
+            "R2": 0.9235
+        }
+    },
+    "selected_model": "Random Forest",
+    "test_results": {
+        "MAE": 4.733,
+        "RMSE": 5.985,
+        "R2": 0.9225
+    },
+    "prediction_interval": {
+        "nominal_level": 0.9,
+        "radius_minutes": 12.093,
+        "observed_test_coverage": 0.9533
+    }
+}
